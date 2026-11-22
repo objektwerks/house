@@ -3,7 +3,7 @@ organization := "objektwerks"
 version := "4.0.0"
 scalaVersion := "3.10.1"
 libraryDependencies ++= {
-  val oxVersion = "1.1.0"
+  val oxVersion = "1.1.1"
   val tapirVersion = "1.14.1"
   val jsoniterVersion = "2.43.0"
   Seq(

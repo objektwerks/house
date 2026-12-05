@@ -1,7 +1,7 @@
 name := "house"
 organization := "objektwerks"
 version := "4.0.0"
-scalaVersion := "3.10.1"
+scalaVersion := "3.10.2-RC1"
 libraryDependencies ++= {
   val oxVersion = "1.1.2"
   val tapirVersion = "1.14.1"
